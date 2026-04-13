@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tennis Scoreboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="min-h-screen bg-slate-50 text-slate-900">
+    <main class="mx-auto max-w-5xl px-6 py-12">
+      <header class="mb-8">
+        <h1 class="text-3xl font-bold tracking-tight">Tennis Scoreboard</h1>
+        <p class="mt-2 text-sm text-slate-600">Live court snapshots</p>
+      </header>
+
+      <section
+        id="courts-container"
+        class="grid grid-cols-1 gap-4 sm:grid-cols-2"
+        aria-label="Courts"
+      ></section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
